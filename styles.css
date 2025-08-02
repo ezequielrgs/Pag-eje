@@ -1,0 +1,96 @@
+/* Estilos generales */
+section {
+  margin: 30px auto;
+  max-width: 800px;
+  padding: 10px;
+  border: 2px solid #ccc;
+}
+
+/* Ejercicio 1: Grid Básico */
+.grid-basico {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 100px 100px;
+  gap: 10px;
+}
+.grid-basico div {
+  background-color: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Ejercicio 2: Áreas de Grid */
+.grid-areas {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 60px 150px 60px;
+  gap: 10px;
+}
+.grid-areas .header {
+  grid-area: header;
+  background-color: orange;
+}
+.grid-areas .sidebar {
+  grid-area: sidebar;
+  background-color: green;
+}
+.grid-areas .content {
+  grid-area: content;
+  background-color: yellow;
+}
+.grid-areas .footer {
+  grid-area: footer;
+  background-color: darkblue;
+  color: white;
+  text-align: center;
+}
+
+/* Ejercicio 3: Espaciado y Alineación */
+.grid-alineacion {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  grid-template-rows: repeat(2, 100px);
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+}
+.grid-alineacion .item {
+  background-color: blue;
+  padding: 20px;
+  font-weight: bold;
+}
+.grid-alineacion .especial {
+  justify-self: end;
+  align-self: start;
+  background-color: lightblue;
+  color: white;
+}
+
+/* Ejercicio 4: Ubicación Avanzada */
+.grid-avanzado {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 80px);
+  gap: 10px;
+}
+.grid-avanzado div {
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+.grid-avanzado .dos {
+  grid-column: span 2;
+  background-color: pink;
+}
+.grid-avanzado .cuatro {
+  grid-row: span 2;
+  background-color: purple;
+}
